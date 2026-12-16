@@ -10,7 +10,7 @@ Records we asked for and received. Documents are redacted only to protect minors
 - Chilcoat v. San Juan County — December 15, 2026 — six files, including the post and two images
   - The Tenth Circuit ruled for San Juan County in Rosalie Chilcoat's civil suit; the criminal charges against her had previously been dismissed with prejudice.
   - Withheld: a clean public copy of the Tenth Circuit opinion is not yet in hand.
-- Colorado Proposition 134 — Boulder County District Court — December 13, 2026 — eight files, including one 26-page motion PDF
+- Colorado Proposition 134 — Boulder County District Court — December 13, 2026 — eight files, including one 22-page motion PDF
   - The package includes the motion in Poe v. Colorado; a temporary restraining order was issued December 10, before the measure's planned January 1 start.
   - Redactions and withheld: contact details are redacted; plaintiffs' real identities are not included; the signed order is not yet in hand.
 - Atkocaitis v. New Hampshire Department of Health and Human Services — New Hampshire Supreme Court — December 12, 2026 — seven files
