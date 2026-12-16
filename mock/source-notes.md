@@ -13,7 +13,7 @@ for public reference with private identifiers protected.
 - Subject: Pierce County Sheriff internal affairs 16CRT-0026, Brady and
   potential impeachment disclosure material. Installment 1 contains no dated
   formal Brady list entry.
-- The 1,201 pages are presented in four parts for reading and download,
+- The 1,201 pages are presented in twenty-six parts for reading and download,
   and as one complete file. Private identifiers are protected throughout:
   minor and family material, signatures, and personal contact and account
   details are covered. Officer names in officer context stand.
