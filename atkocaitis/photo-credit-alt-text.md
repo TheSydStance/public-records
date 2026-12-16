@@ -1,0 +1,2 @@
+Photo: New Hampshire Supreme Court building, SayCheeeeeese, Wikimedia Commons, public domain.
+Alt text: The New Hampshire Supreme Court building in Concord. A light stone front with gold lettering reading NEW HAMPSHIRE SUPREME COURT, red double doors, a white tower with a gold dome behind it, brick wings on both sides, green lawn, trees, and a blue New Hampshire flag on a tall pole to the right under a cloudy sky.
