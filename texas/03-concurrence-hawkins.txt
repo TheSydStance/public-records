@@ -1,0 +1,53 @@
+Concurring opinion of Justice Hawkins, joined by Justice Busby, Supreme Court of Texas, No. 25-0759, December 11, 2026. Plain-text copy for easy reading; the court's opinion PDF is included in this package as the official document.
+
+JUSTICE HAWKINS, joined by Justice Busby, concurring.
+A group of citizens suspected that public money was being mishandled at a public sports facility owned by Respondent Highland Park Independent School District. The District hired a law firm to investigate. That law firm in turn hired an accounting firm to examine the facility’s books and prepare a report summarizing its findings. Everyone agrees that had the District directly hired the accounting firm, the Public Information Act would render the resulting report “core public information” subject to public disclosure. TEX. GOV’T CODE § 552.022(a). But instead, the District availed itself of a path we blessed 25 years ago in In re City of Georgetown, 
+53 S.W.3d 328, 331
+ (Tex. 2001). Because a law firm requested the analysis, the resulting report—a factual summary, devoid of legal advice, prepared by non-lawyers to memorialize the findings of an investigation—became privileged, exempt from disclosure just like an attorney’s emails outlining his litigation strategy. The District’s taxpayers paid the tab for the report, and no taxpayer will ever get to see what the accountants found, simply because it was routed through a lawyer.
+Were I writing on a blank slate, I would struggle to accept that result. As one justice of the court of appeals observed, the decision below reflects an understanding of the Public Information Act’s privilege exception that creates “dangers and absurdities” and “the potential for strategic abuses.” 741 S.W.3d 283, 295 (Tex. App.—Dallas 2025) (Lewis, J., concurring). To my eye, Petitioner makes a compelling argument that as an original matter, the Legislature’s demand to “liberally construe[]” the Act “in favor of granting a request for information”—in order to vindicate the “fundamental philosophy of the American constitutional form of representative government” favoring the availability of “complete information about the affairs of the government”—requires the disclosure of the factual report at issue here. See TEX. GOV’T CODE § 552.001(a), (b).
+So why am I concurring rather than dissenting? Because we are not writing on a blank slate. As the Court properly recognizes, “[t]he rule of law depends in large part on adherence to the doctrine of stare decisis.” Ante at 2 (quoting Welch v. Tex. Dep’t of Highways & Pub. Transp., 
+483 U.S. 468, 478-79
+ (1987)); see also Patterson v. McLean Credit Union, 
+491 U.S. 164, 172-73
+ (1989) (“The Court has said often and with great emphasis that ‘the doctrine of stare decisis is of fundamental importance to the rule of law.’” (quoting Welch, 
+483 U.S. at 494
+)). The Court explains that the core argument Petitioner brings to us today was fully litigated in Georgetown—carefully analyzed in a robust decision and pressure-tested by a scholarly dissent. Georgetown has been understood to settle the meaning of a heavily litigated statute for over two decades. Governmental units big and small from Beaumont to El Paso have sought legal advice in reliance on Georgetown, and the Legislature has amended the Act repeatedly—including Section 552.022—without disturbing our holding.
+Recognizing that “[a]dherence to precedent remains the touchstone of a neutral legal system that provides stability and reliability,” Mitschke v. Borromeo, 
+645 S.W.3d 251, 263
+ (Tex. 2022), the Court wisely observes that Georgetown can be overturned only upon the most demanding of showings that look far beyond how we might interpret the statutory text ourselves today in the first instance unburdened by precedent, ante at 11-12; see Mitschke, 
+645 S.W.3d at 260
+ (noting “the doctrine exists to protect wrongly decided cases”). No such showing has been made here. Today’s decision thus reflects a triumph of “the evenhanded, predictable, and consistent development of legal principles” that honors the rule of law. See Payne v. Tennessee, 
+501 U.S. 808, 827
+ (1991).
+Any remaining debate now shifts to the Legislature. If our elected representatives share my misgivings about the outcome today, it seems to me that a legislative solution is eminently discernible and workable. One option—the maximalist, most pro-disclosure approach—would be to revise “other law” to “other statutes,” or otherwise clarify that court-promulgated rules do not render material “confidential” for purposes of the Public Information Act. See TEX. GOV’T CODE § 552.022(a). This approach would embrace the Georgetown dissent and foreclose a school district’s ability to shield documents generated at the request of counsel.
+A more modest approach, however, would be to codify a distinction between legal advice and everything else, including factual reports. Georgetown declined to draw that line, but the Legislature could—and the Kovel doctrine would provide a good framework for doing so. See United States v. Kovel, 
+296 F.2d 918, 921-22
+ (2d Cir. 1961). Kovel acknowledged that because “[a]ccounting concepts are a foreign language to some lawyers in almost all cases, and to almost all lawyers in some cases,” “the presence of the accountant is necessary, or at least highly useful, for the effective consultation between the client and the lawyer which the privilege is designed to permit.” 
+Id. at 922
+. At the same time, “[i]f what is sought is not legal advice but only accounting service, . . . or if the advice sought is the accountant’s rather than the lawyer’s, no privilege exists.” 
+Id.
+ The Second Circuit acknowledged that any difficulty administering this “line we have drawn” “is the inevitable consequence of having to reconcile the absence of a privilege for accountants and the effective operation of the privilege of client and lawyer under conditions where the lawyer needs outside help.” 
+Id.
+ It is a necessary distinction to ensure that “the privilege is neither to be unduly expanded nor to become a trap.” 
+Id. at 923
+.
+Kovel thus stands for the proposition that lawyers cannot, “simply by placing accountants, scientists or investigators on their payrolls,” shield communications that would be unprivileged if those professionals were “operating under their own steam.” 
+Id. at 921
+. And that principle has been fleshed out in a robust body of caselaw developed over the six decades since. Some of the more famous instances, cited frequently, include the Second Circuit’s decision denying privilege to an investment banker who gave counsel information the client lacked, because the privilege protects “communications between a client and an attorney, not communications that prove important to an attorney’s legal advice to a client.” United States v. Ackert, 
+169 F.3d 136, 139
+ (2d Cir. 1999). The First Circuit has denied protection to an accounting firm’s work, holding that a third party’s involvement must be “nearly indispensable or serve some specialized purpose in facilitating the attorney-client communications.” Cavallaro v. United States, 
+284 F.3d 236, 249
+ (1st Cir. 2002) (citation omitted). And the Seventh Circuit has refused to extend privilege to “a dual-purpose document”—in that case, documents prepared for both tax returns and litigation—lest litigants “invoke, in effect, an accountant’s privilege, provided that they used their lawyer to fill out their tax returns.” United States v. Frederick, 
+182 F.3d 496, 501
+ (7th Cir. 1999).
+These cases and others ask what has become a familiar question in courts nationwide: Does a document convey legal advice, or does it record factual information that would look the same without a lawyer’s involvement? I see no reason why our Public Information Act could not be amended to require our state courts to undertake a similar inquiry. 
+1
+*
+The Act declares that “[t]he people, in delegating authority, do not give their public servants the right to decide what is good for the people to know and what is not good for them to know.” TEX. GOV’T CODE § 552.001(a). If Georgetown unduly minimized that directive, it is for our Legislature to say so.
+With these observations, I concur.
+Kyle D. Hawkins
+Justice
+OPINION FILED: December 11, 2026
+Footnotes
+1
+Other States have drawn this line, and I expect their jurisprudence could provide our Legislature guidance. Georgia, for example, generally protects an investigating attorney’s legal conclusions but not the investigation’s factual findings. See GA. CODE § 50-18-72(a)(41)-(42).
