@@ -1,9 +1,15 @@
-# Negrete source notes
+# Source notes — Mark Negrete
 
-Sources: Criminal Justice Training Commission Statement of Charges No. 21-038 (June 26, 2024), Final Order Revoking Peace Officer Certification (served February 24, 2025), and Selah grievance settlement Exhibit B-1.
-
-The Final Order records a voluntary surrender on January 10, 2025 and revocation of peace officer certification. The Selah grievance settlement records dishonesty not sustained, sexual harassment unfounded, a 14-day suspension, and a demotion.
-
-The documents in this set state no merits ruling on dishonesty or sexual harassment, no deferred prosecution outcome, and no DUI conviction.
-
-Victim and complainant material is redacted.
+- Washington State Criminal Justice Training Commission, Statement of
+  Charges No. 21-038, dated June 26, 2024.
+- Washington State Criminal Justice Training Commission, Final Order
+  Revoking Peace Officer Certification No. 21-038. The order records the
+  voluntary surrender of certification on January 10, 2025, and states that
+  the certification is revoked.
+- City of Selah grievance settlement, Exhibit B-1: dishonesty not sustained,
+  sexual harassment unfounded, 14-day unpaid suspension, and demotion.
+- No judge ruled on dishonesty or on sexual harassment. The certification
+  hearing set for January 13, 2025 did not take place because the
+  certification was surrendered first.
+- Photo: Yakima County Courthouse by Chetsford, CC BY-SA 4.0, via Wikimedia
+  Commons.
