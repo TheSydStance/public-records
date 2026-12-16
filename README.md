@@ -4,27 +4,22 @@ Records we asked for and received. Documents are redacted only to protect minors
 
 ## Index, newest first
 
-- Town of Middlebury v. Middlebury Police Union Local 034 — Connecticut Appellate Court — December 16, 2026 — six files, including one video and two image cards
-  - The court reversed judgments that set aside arbitration awards reinstating two union leaders; the opinion is dated December 15.
-  - Withheld: post text and a clean public copy of the opinion are not yet in hand; earlier video drafts are excluded.
-- Chilcoat v. San Juan County — December 15, 2026 — six files, including the post and two images
-  - The Tenth Circuit ruled for San Juan County in Rosalie Chilcoat's civil suit; the criminal charges against her had previously been dismissed with prejudice.
-  - Withheld: a clean public copy of the Tenth Circuit opinion is not yet in hand.
-- Colorado Proposition 134 — Boulder County District Court — December 13, 2026 — eight files, including one 22-page motion PDF
-  - The package includes the motion in Poe v. Colorado; a temporary restraining order was issued December 10, before the measure's planned January 1 start.
-  - Redactions and withheld: contact details are redacted; plaintiffs' real identities are not included; the signed order is not yet in hand.
-- Atkocaitis v. New Hampshire Department of Health and Human Services — New Hampshire Supreme Court — December 12, 2026 — seven files
-  - The court affirmed dismissal of claims against New Boston, its police department, and seven officers.
-  - Withheld: the full opinion is not yet in hand; additional abuse details and identifying information about other minors are not included.
-- Brandon Teena — December 12, 2026 — eight files, including two images
-  - A birthday remembrance of Brandon Teena, born December 12, 1972.
-  - Withheld: court records about violence against him and further details are held for the separate December 31 post; nothing else is held back.
+- Middlebury, Connecticut — December 16, 2026 — six files: story in MD and TXT, video MP4 with poster, and two images
+  - Story about a secret probe of two Middlebury Police Union Local 034 leaders; their grievances were denied.
+- Chilcoat — San Juan County, Utah / Bears Ears — December 15, 2026 — six files
+  - Covers the Kiva Koffeehouse lawsuit and a complaint about the BLM Bears Ears resource management plan.
+- Colorado Proposition 134 — December 13, 2026 — eight files
+  - Includes the Proposition 134 TRO motion and Colorado Attorney General correspondence, file W00456.
+  - Redactions: emails are redacted.
+- Atkocaitis v. New Hampshire Department of Health and Human Services, No. 2024-0530 — New Hampshire Supreme Court — December 12, 2026 — seven files, including a 13-page slip opinion
+  - A New Hampshire Supreme Court police-on-duty ruling.
+- Brandon Teena — December 12, 2026 — eight files
+  - A birthday remembrance and date-of-birth correction, including a Nebraska DHHS correction letter; name and gender are unchanged.
 - Mark Negrete — Selah Police — December 12, 2026 — 11 package files, including three redacted PDFs; six earlier files are preserved under `negrete/pre-existing/`
   - The state revoked former Selah officer Negrete's peace officer certification after he surrendered it; the city settlement left dishonesty not sustained and sexual harassment unfounded.
   - Withheld: exhibits, audio and video, medical details, and witness, family, and coworker-identifying material.
-- Texas audit ruling — Supreme Court of Texas — December 11, 2026 — nine files, including a 26-page opinion PDF and the concurrence in text
-  - The court kept in place the withholding of Highland Park ISD's accounting firm's investigative report; Justice Hawkins's concurrence is included.
-  - Withheld: the investigative report itself, which the district withheld under attorney-client privilege; nothing else is held back.
+- Texas audit ruling — Supreme Court of Texas, Texas Public Policy Foundation v. Highland Park ISD, No. 25-0759 — December 11, 2026 — nine files, including a 26-page opinion and concurrence
+  - Decided December 11, 2026; the Seay Tennis Center report is withheld.
 - Scott T. Mock — Pierce County Sheriff — December 11, 2026 — internal affairs installment 1, withheld index, source notes
   - Pierce County Sheriff internal affairs and potential impeachment records on Deputy Scott T. Mock, installment 1.
   - Withheld: 1,201 page images, for minor, family, medical, and private-identifier material.
