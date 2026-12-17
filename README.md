@@ -2,7 +2,7 @@
 
 ## Granger Flock camera records (December 16, 2026)
 
-Fifty-four camera events with no name attached, and Granger closed the request anyway. The documents include the contract, policy, event logs, and transparency portal records, with private identifiers protected.
+The package contains 13 files: records from the City of Granger, Washington, documenting 54 Flock camera events with no name attached to any of them. The documents include the contract, policy, event logs, transparency portal records, and the cleaned search audit, with private identifiers protected.
 
 - Documents: [granger](granger/)
 - Archive: https://archive.org/details/syd-stance-granger-20261216
