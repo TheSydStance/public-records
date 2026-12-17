@@ -1,5 +1,12 @@
 # The Syd Stance Public Records
 
+## Granger Flock camera records (December 16, 2026)
+
+Fifty-four camera events with no name attached, and Granger closed the request anyway. The documents include the contract, policy, event logs, and transparency portal records, with private identifiers protected.
+
+- Documents: [granger](granger/)
+- Archive: https://archive.org/details/syd-stance-granger-20261216
+
 Records we asked for and received. Documents are redacted only to protect minors, victims, medical details, and private identifiers. Anything withheld is named in each set's withheld index.
 
 ## Index, newest first
