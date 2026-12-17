@@ -10,3 +10,4 @@ December 16, 2026
 - granger-event-log-summary.pdf (87160 bytes) sha256 3840fe3f47bd89c176e1f9dd2c81c97d2872f21f085694f46c30cff7dc456719
 - granger-event-log-full.pdf (275890 bytes) sha256 011debf203cee33bf700dd55f664059b985e00f3d3eec50a697aca0d317b3b35
 - granger-headline-card.jpg (271636 bytes) sha256 7a3daa239fa8480037d56a7617c3e344e2721a2ff988bbead3673044f4672140
+- granger-search-access-audit-2026-166.pdf (6477555 bytes) sha256 375760d917baf04bf0a271d0948ac5a0031d54b5d5ae6b7905170232501ac550
