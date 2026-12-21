@@ -1,5 +1,4 @@
 # The Syd Stance Public Records
-Public records request tracker: https://github.com/TheSydStance/public-records/blob/main/tracker.md
 
 ## Shogren disciplinary opinion (December 20, 2026)
 
