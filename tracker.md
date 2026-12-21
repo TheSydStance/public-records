@@ -42,10 +42,10 @@ Status words mean: Awaiting response means the agency has the request and paper 
 - Yakima Housing Authority. Aggregate housing records January 2023 onward, tenant identifiers redacted, paper about January 15, 2027. Status: Awaiting response, paper about January 15, 2027.
 - Sunnyside, request C000246. Clarification sent December 16, 2026, balance zero, next about January 15, 2027. Status: Clarification sent, next about January 15, 2027.
 - Criminal Justice Training Commission, requests R003645 and R003646. Keith Swank and Elizabeth Morgan certification paper and Harold Ashworth paper, clarifications sent December 18, 2026, estimates and answers owed, clocks about January 17, 2027. Status: Clarification sent, estimates owed, about January 17, 2027.
-- Yakima County, requests Y039046 and Y039040. In-car and dash videos, $1.05 invoice each, payment windows about January 17, 2027, no payment made. Status: Awaiting response.
+- Yakima County, requests Y039046 and Y039040. In-car and dash videos, $1.05 invoice each, payment windows about January 17, 2027, no payment made. Status: Fee $1.05 each, payment window about January 17, 2027.
 - Office of Independent Investigations, request P000195. Budget records, further response on or before January 19, 2027. Status: Awaiting response, on or before January 19, 2027.
 - Washington State Bar Association. Shogren disciplinary hearing transcript, exhibit list, admitted and refused exhibits, hearing officer papers, Board adoption order, sent December 20, 2026, acknowledgment about January 3, 2027, response about January 19, 2027, 15 cents per scanned page, estimate demanded first. Status: Awaiting response, acknowledgment about January 3, 2027, response about January 19, 2027, fee estimate demanded first.
-- Ecology, request P033318. Port of Sunnyside enforcement records, filed December 18, 2026, records estimated on or before January 20, 2027. Status: Clarification sent, next about January 15, 2027.
+- Ecology, request P033318. Port of Sunnyside enforcement records, filed December 18, 2026, records estimated on or before January 20, 2027. Status: Awaiting response, on or before January 20, 2027.
 - Ecology, request P030834. Records request, next update January 22, 2027. Status: Awaiting response, update January 22, 2027.
 - Yakima School District, request PRR_1195. Records by January 27, 2027. Status: Awaiting response, by January 27, 2027.
 - Yakima School District, request 2026-264. Restraint and isolation summaries 2023-24 through 2025-26, filed December 14, 2026, answer awaited. Status: Awaiting response.
@@ -85,7 +85,7 @@ Status words mean: Awaiting response means the agency has the request and paper 
 - Yakima County, request Y039017. Temporary occupancy records with open conditions including Zirkle Fruit fire watch, open. Status: Awaiting response.
 - Yakima County, request Y039044. Deleted bodycam policy section 302.11 follow-up sent December 16, 2026, answer awaited. Axon request Y039045 gaps wait for January installment by Syd pick. Status: Awaiting response.
 - Toppenish, request P004244. Fourteen-camera locator reply sent December 15, 2026, answer awaited. Status: Awaiting response.
-- Moxee Flock. Closed December 15, 2026, search descriptions and annual audit asked, audit needs new request once finished, one year to seek judicial review. Status: Awaiting response.
+- Moxee Flock. Closed December 15, 2026, search descriptions and annual audit asked, audit needs new request once finished, one year to seek judicial review. Status: Follow-up window, search descriptions and annual audit awaited.
 - Federal Bureau of Investigation appeal. Acknowledged, answer awaited. Status: Awaiting response.
 - Yakima County Sheriff, request Y038837. Video records, fee $1.25 unpaid. Status: Awaiting response.
-- Grandview Police Flock. Records ready for $10 fee, Syd declined outside budget, closing reply sent December 14, 2026, silent hold. Status: Awaiting response.
+- Grandview Police Flock. Records ready for $10 fee, Syd declined outside budget, closing reply sent December 14, 2026. Status: Fee declined, $10 outside budget, closed unless fee falls.
