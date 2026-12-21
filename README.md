@@ -1,4 +1,5 @@
 # The Syd Stance Public Records
+[Public Records Request Tracker](tracker.md)
 
 ## Shogren disciplinary opinion (December 20, 2026)
 
