@@ -1,0 +1,13 @@
+Subject: Granger, Washington Flock records - city directed questions to Flock
+
+Hello,
+
+My name is Sydnei Bell. I publish public records work as The Syd Stance, and I am writing because the City of Granger, Washington directed me to Flock itself. In closing public records request PRR2026-187 on December 16, the city stated it had produced all retrievable records and that questions about system limits should be directed to Flock.
+
+The records the city produced raise four questions only Flock can answer. First, the city's event log contains fifty four events recorded under an invalid user identity, all create actions from December 2024 into 2025. What does an invalid user identity mean in Flock's system, and what creates one. Second, did any of those fifty four events create network shares of Granger camera data with any other agency, and if so, with whom. Third, the city's contract references Exhibit C in section 10.4, the city states it does not hold an executed copy, and the link provided was Flock's generic public implementation guide. Does Flock hold an executed Exhibit C for Granger, and will Flock provide it or confirm in writing that none exists. Fourth, what system limits prevent the city from answering these questions from its own records, in Flock's own words.
+
+I understand Flock is a private company and I am asking as a publisher, not under public records law. The Granger documents are already public, the city's lieutenant has an answer due December 21 on the invalid user identity, and I would rather include Flock's own explanation than publish without it. A written reply by email is fine, and I will quote it accurately.
+
+Thank you for your time.
+
+Syd
