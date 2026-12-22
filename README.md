@@ -1,6 +1,6 @@
 # The Syd Stance Public Records
 
-I ask the government for records in public. I publish what comes back.
+I ask the government for records in public. Each request line links to its folder. The folder holds the paper behind that request.
 
 ## Start here
 
@@ -20,4 +20,4 @@ I ask the government for records in public. I publish what comes back.
 
 ## All document sets, newest first
 
-Each story folder holds source documents, manifest, source notes, and withheld index. Documents are redacted only to protect minors, victims, medical details, and private identifiers.
+Each story folder holds source documents and source notes. Documents are redacted only to protect minors, victims, medical details, and private identifiers.
