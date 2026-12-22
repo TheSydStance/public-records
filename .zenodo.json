@@ -1,1 +1,43 @@
-{"access_right":"open","creators":[{"affiliation":"The Syd Stance","name":"Bell, Syd"}],"description":"Public records requests tracked in public. Tracker updated December 22, 2026, 81 request lines, 83 documentation folders on GitHub. Public records and source documents behind The Syd Stance stories, packages through Shogren, December 22, 2026. New in this version: Port of Olympia, City of Lacey / Thurston County Coroner, Washington State University, and new December 20, 2026 request and production packages. The live tracker at https://github.com/TheSydStance/public-records/blob/main/tracker.md lists each request, status, and files; this archived snapshot captures the repository contents at publication. Records were obtained from public agencies in Washington and other states and are republished for research and public accountability. Some productions arrived in part, are still arriving, or were denied and are under appeal. Personal data in agency records is reproduced as released; contact The Syd Stance about any specific document.","keywords":["public records","Washington","FOIA","government transparency","journalism","The Syd Stance"],"license":"cc-by-4.0","publication_date":"2026-12-22","related_identifiers":[{"identifier":"https://github.com/TheSydStance/public-records/tree/v2026.12.22","relation":"isSupplementTo","resource_type":"dataset"},{"identifier":"10.5281/zenodo.25212831","relation":"isIdenticalTo","resource_type":"dataset"}],"title":"The Syd Stance Public Records – December 22, 2026","upload_type":"dataset","version":"v2026.12.22"}
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "The Syd Stance",
+      "name": "Bell, Syd"
+    }
+  ],
+  "description": "<p>Public records requests tracked in public. Tracker updated December 22, 2026, 81 request lines, 83 documentation folders on GitHub.</p>\n<p>Archive of The Syd Stance public-records repository: tracker, request packages through <a href=\"https://github.com/TheSydStance/public-records/tree/main/requests/pdc-gaspar-176595\">Brian Gaspar, December 21, 2026</a> (newest first), requests-folders zip, corrections and index. Start here: <a href=\"https://sites.google.com/view/thesydstancepublicrecords/home\">Google Sites</a>.</p>\n<p>New in this version: Brian Gaspar, December 21, 2026, newest first; updated tracker wording and Google Sites link.</p>\n<p>Read the live tracker at <a href=\"https://github.com/TheSydStance/public-records/blob/main/tracker.md\">tracker.md</a> and the <a href=\"https://github.com/TheSydStance/public-records/blob/main/README.md\">README</a>. Corrections: <a href=\"https://thesydstance.substack.com/p/corrections\">thesydstance.substack.com/p/corrections</a>.</p>",
+  "keywords": [
+    "public records",
+    "Washington",
+    "tracker",
+    "Syd Stance"
+  ],
+  "license": "cc-by-4.0",
+  "publication_date": "2026-12-22",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/TheSydStance/public-records/tree/v2026.12.22.1",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/TheSydStance/public-records",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://sites.google.com/view/thesydstancepublicrecords/home",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://archive.org/details/syd-stance-document-index",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "The Syd Stance Public Records \u2013 December 22, 2026",
+  "upload_type": "dataset",
+  "version": "v2026.12.22.1"
+}
