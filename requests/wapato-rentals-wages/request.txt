@@ -1,21 +1,3 @@
-# Email
-
-## Message
-
-Sent: Sat, 19 Dec 2026 19:05:19 +0000  
-Sent (UTC): 2026-12-19T19:05:19.000Z  
-Sent (America/Los_Angeles): 2026-12-19T11:05:19.000-08:00  
-Gmail message: 1a28fb1bce7c1be7  
-Thread: 1a28fb1bce7c1be7  
-Body coverage: full  
-Body format: markdown  
-
-## Attachments
-
-No attachments.
-
-## Body
-
 Hello,
 
 My name is Sydnei Bell, and I hope you are doing well. I am writing to request copies of public records under the Washington Public Records Act, RCW 42.56. Please send the records electronically to [email redacted].
@@ -31,4 +13,7 @@ If any category has no records, please say so in writing and describe the search
 Thank you for your help with this.
 
 Sydnei Bell
-[home address and email redacted]
+
+[home address redacted]
+
+Naches, WA 98937
