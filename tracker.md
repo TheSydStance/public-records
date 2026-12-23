@@ -39,7 +39,7 @@ Closed means the agency finished handling the request, whether records came, no 
 - Yakima County, request Y039325. Pretrial services records. Next installment about December 29, 2026. [Files](requests/yakima-county-y039325-pretrial-services/)
 - Office of Independent Investigations, request P000193. Police use-of-force investigation records. Next installment estimated December 30, 2026. [Files](requests/oii-p000193-use-of-force/)
 - Selah, requests 26-707 and 26-720. Flock camera network audit records. Completion expected December 31, 2026. [Flock audit documents 26-707](requests/selah-26-707-flock-audit/) [Flock audit documents 26-720](requests/selah-26-720-flock-audit/)
-- Intercity Transit, request PRR-2026-265. Community Van and Olympia bus financial records. Next installment on or before December 31, 2026. [Files](requests/intercity-prr-2026-265-transit-finances/)
+- Intercity Transit, request PRR-2026-265. Community Van and Olympia bus financial records. Blank form received, fare records confirmation asked, next December 31, 2026. [Files](requests/intercity-prr-2026-265-transit-finances/)
 - Yakima County, request Y039370. Jail deaths records. Next installment about January 6, 2027. [Files](requests/yakima-county-y039370-jail-deaths/)
 - Yakima County, request Y038988. Settlements of claims against the county, releases, and payment proof.  Next installment about January 8, 2027. [Files](requests/yakima-county-y038988-tort-settlements/)
 - Ecology, request P033196. Port of Sunnyside and Darigold outfalls, discharge permits, inspections, violations, and enforcement, January 2023 onward. Estimated on or before January 13, 2027. [Files](requests/ecology-p033196-sunnyside-discharges/)
@@ -100,6 +100,9 @@ Closed means the agency finished handling the request, whether records came, no 
 - City of Granger, request 2026-172. Trejo and Marks personnel files. Employee notice sent December 9, 2026, earliest release December 29, 2026. [Files](requests/granger-2026-172-personnel/)
 
 - Yakima County Sheriff, request Y038971. Civil Division writs and property sales log. Sixteen sale notices received, log missing, follow-up sent, next December 31, 2026. [Files](requests/yakima-county-y038971-writs-log/)
+
+- Criminal Justice Training Commission, request R003647. Yakima County officers final dispositions, 2021 to 2026. Twenty-seven files received, 93 cases listed, coverage follow-up sent. [Files](requests/cjtc-r003647-final-dispositions/)
+- Pierce County Prosecuting Attorney, request P050579. Keith Swank and Elizabeth Morgan records. Clarification sent, installment March 4, 2027. [Files](requests/pierce-p050579-swank-morgan/)
 
 ## Closed
 
