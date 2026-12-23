@@ -105,3 +105,4 @@ Closed means the agency finished handling the request, whether records came, no 
 ## Closed on Fees
 
 - Grandview Police Department. Flock camera records ready for a $10 fee. Closed December 14, 2026. [Files](requests/grandview-police-flock-records/)
+- Yakima County Sheriff, request Y039044-112226. Body-worn camera policy section 302.11 removed between October 2026 manuals, county answer December 22, 2026, open question remains. [Files](requests/yakima-county-y039044-body-camera/)
