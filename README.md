@@ -4,7 +4,7 @@ Start here: thesydstance.org. Stories, records tracker, documents, and correctio
 
 I ask the government for records in public. Each request line links to its folder. The folder holds the paper behind that request.
 
-Public records requests tracked in public. Tracker updated December 23, 2026, 88 request lines, 90 documentation folders on GitHub.
+Public records requests tracked in public. Tracker updated December 23, 2026, 90 request lines, 92 documentation folders on GitHub.
 
 ## Start here
 
