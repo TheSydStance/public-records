@@ -1,3 +1,3 @@
-# selah-26-720-flock-audit
+# Selah 26 720 Flock Audit
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Start here. This page tells what I asked for and what came back.

@@ -1,3 +1,5 @@
-# toppenish-p004244-flock-locations
+# Toppenish P004244 Flock Locations
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Toppenish, request P004244. Records showing Flock camera locations. Next installment February 16, 2027.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

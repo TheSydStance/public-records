@@ -1,3 +1,5 @@
-# grandview-police-flock-records
+# Grandview Police Flock Records
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Grandview Police Department. Flock camera records ready for a $10 fee. Closed December 14, 2026.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

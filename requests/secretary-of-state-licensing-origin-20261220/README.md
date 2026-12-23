@@ -1,7 +1,5 @@
-# Secretary of State Licensing-origin voter registration
+# Secretary Of State Licensing Origin 20261220
 
-Sent December 20, 2026. Answer expected about December 28, 2026.
+Secretary of State. Licensing-origin voter registration errors, cancellations, referrals, and ballots, 2010 to 2026. Sent December 20, 2026, answer expected about December 28, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

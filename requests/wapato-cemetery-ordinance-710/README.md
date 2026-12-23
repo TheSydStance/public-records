@@ -1,7 +1,5 @@
-# City of Wapato cemetery fund Ordinance 710
+# Wapato Cemetery Ordinance 710
 
-Sent December 20, 2026. Answer expected about December 28, 2026.
+City of Wapato. Cemetery endowment and improvement fund records, Ordinance 710, fund balances, transfers, employee costs, and committee records. Sent December 20, 2026, answer expected about December 28, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

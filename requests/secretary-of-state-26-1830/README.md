@@ -1,7 +1,5 @@
-# Secretary of State request 26-1830 voter list maintenance
+# Secretary Of State 26 1830
 
-Filed December 21, 2026. First response due December 29, 2026.
+Secretary of State, request 26-1830. Voter list maintenance cancellations by county and reason, ERIC report totals, and county audits. Filed December 21, 2026, first response due December 29, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

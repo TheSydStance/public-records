@@ -1,3 +1,5 @@
-# yakima-county-y038993-payroll
+# Yakima County Y038993 Payroll
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Yakima County, request Y038993. County payroll records. Next installment about December 23, 2026.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

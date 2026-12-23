@@ -1,7 +1,5 @@
-# City of Wapato insurance and claim Report 1041026
+# Wapato Insurance 1041026
 
-Sent December 19, 2026. Answer expected about December 28, 2026.
+City of Wapato. Insurance coverage and claim file for State Auditor Fraud Report 1041026. Sent December 19, 2026, answer expected about December 28, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

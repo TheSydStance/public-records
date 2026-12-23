@@ -1,7 +1,5 @@
-# Public Disclosure Commission Case 176595 Brian Gaspar
+# Pdc Gaspar 176595
 
-Sent December 21, 2026. First response due December 29, 2026.
+Public Disclosure Commission, Case 176595. Brian Gaspar signed final order, hearing recording, amended C-4 reports, payment proof, and website expenditure amounts. Sent December 21, 2026, first response due December 29, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.

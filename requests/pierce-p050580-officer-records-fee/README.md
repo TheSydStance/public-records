@@ -1,3 +1,5 @@
-# pierce-p050580-officer-records-fee
+# Pierce P050580 Officer Records Fee
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Pierce County, request P050580. Keith Swank records. Fee estimate $1,250 disputed, installment January 29, 2027.
+
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.

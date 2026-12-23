@@ -1,3 +1,5 @@
-# yakima-county-y039435-audit-controls
+# Yakima County Y039435 Audit Controls
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Yakima County, request Y039435. County audit controls records. Filed December 18, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.
