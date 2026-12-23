@@ -1,6 +1,6 @@
 # Public Records Request Tracker
 
-I ask the government for records in public. This page shows what I asked for, the confirmation number where the agency gave one, and where each request stands. Updated December 22, 2026. Select Files to see the documents saved for that request.
+I ask the government for records in public. This page shows what I asked for, the confirmation number where the agency gave one, and where each request stands. Updated December 23, 2026. Select Files to see the documents saved for that request.
 
 Solicito información al gobierno de manera pública.
 
@@ -13,11 +13,11 @@ Closed means the agency finished handling the request, whether records came, no 
 ## In Progress
 
 - City of Granger Police Department. Flock camera searches, network shares, and invalid user records. Lieutenant answer awaited. [Files](requests/granger-police-flock-access/)
-- Union Gap Police Department, request 26-820. Flock license plate reader contracts, policy, Attorney General registration, access and audit records, and annual internal audits. Cost estimate promised by December 23, 2026. [Files](requests/union-gap-26-820-flock-records/)
-- City of Yakima, request 2111042. City manager calendars, who met with whom and when. Waiting for a $3.37 invoice. [Files](requests/yakima-2111042-manager-calendars/)
+- Union Gap Police Department, request 26-820. Flock license plate reader contracts, policy, Attorney General registration, access and audit records, and annual internal audits. Cost estimate $180.10. I narrowed the request in my reply. [Files](requests/union-gap-26-820-flock-records/)
+- City of Yakima, request 2111042. City manager calendars, who met with whom and when. Update January 12, 2027, records in clerks review. [Files](requests/yakima-2111042-manager-calendars/)
 - Yakima Transit, request 2111391. Dial-A-Ride paratransit records. Filed December 14, 2026, answer awaited. [Files](requests/yakima-transit-2111391-paratransit/)
-- Pierce County, request P050655. February 2025 body-camera ban records. Detailed response awaited. [Files](requests/pierce-p050655-body-camera-ban/)
-- Pierce County, request P050656. April 2025 jail death records. Detailed response awaited. [Files](requests/pierce-p050656-jail-death-records/)
+- Pierce County, request P050655. February 2025 body-camera ban records. First installment March 30, 2027. [Files](requests/pierce-p050655-body-camera-ban/)
+- Pierce County, request P050656. April 2025 jail death records. First installment March 30, 2027. [Files](requests/pierce-p050656-jail-death-records/)
 - Yakima County, request Y039322. Parks septic system records. Answer expected about December 23, 2026. [Files](requests/yakima-county-y039322-parks-septic/)
 - Yakima County, request Y038993. County payroll records. Next installment about December 23, 2026. [Files](requests/yakima-county-y038993-payroll/)
 - Port of Sunnyside, requests 2026-10 and 2026-11. Wastewater and settlement records. Follow-up windows about December 26 and 27, 2026. [Wastewater request documents](requests/port-sunnyside-2026-10-wastewater/) [Settlement request documents](requests/port-sunnyside-2026-11-settlements/)
@@ -55,12 +55,12 @@ Closed means the agency finished handling the request, whether records came, no 
 - Yakima School District, request 2026-264 (PRR_1195). Student restraint and isolation annual summaries and aggregate counts, 2023-24 through 2025-26. Due January 27, 2027. [Files](requests/yakima-schools-prr-1195-restraint-isolation/)
 - Toppenish, request P004270. Police internal affairs records. Next installment January 28, 2027, final installment April 7, 2027. [Files](requests/toppenish-p004270-internal-affairs/)
 - Ecology, request P032954. Records destruction paper. Next installment on or before January 28, 2027. [Files](requests/ecology-p032954-records-destruction/)
-- Pierce County, request P050580. Keith Swank records. Fee estimate $1,250 disputed, installment January 29, 2027. [Files](requests/pierce-p050580-officer-records-fee/)
+- Pierce County, request P050580. Keith Swank and Elizabeth Morgan records. First installment January 29, 2027, in-person inspection. I replied exact. [Files](requests/pierce-p050580-officer-records-fee/)
 - City of Yakima, request 2111037. Records destruction logs. Update on records destruction logs about February 4, 2027. [Files](requests/yakima-2111037-destruction-logs/)
 - Portland Public Schools. School records. Next date February 5, 2027. [Files](requests/portland-schools-school-records/)
 - Department of Social and Health Services, request 202612-PRR-434. Yakima Valley School records. Estimate expected about February 16, 2027. [Files](requests/dshs-202612-prr-434-yakima-valley-school/)
 - Toppenish, request P004244. Records showing Flock camera locations. Next installment February 16, 2027. [Files](requests/toppenish-p004244-flock-locations/)
-- Agriculture, request R004005. Pesticide records. Estimated March 26, 2027. [Files](requests/agriculture-r004005-pesticides/)
+- Agriculture, request R004005. Pesticide records. July 2022 case file summary blank, final action No Action. I asked for complete files. [Files](requests/agriculture-r004005-pesticides/)
 - Pierce County, request P049967. Scott Mock Brady-list records. I paid the $0.15 fee. Next installment anticipated on or before February 22, 2027. [Files](requests/pierce-p049967-brady-list/)
 - Pierce County, request P049936. Scott Mock internal affairs file. Records anticipated March 29, 2027. [Files](requests/pierce-p049936-internal-affairs/)
 - Health, request N021442. Julie Evette Fernandez dental assistant reactivation order, Master Case M2024-827, and facility response. Next installment June 14, 2027. [Files](requests/health-n021442-licensing-case/)
@@ -71,7 +71,7 @@ Closed means the agency finished handling the request, whether records came, no 
 - Ecology, request P032953. Official documents and processing notes. Clarification sent December 17, 2026, answer awaited. [Files](requests/ecology-p032953-documents-processing/)
 - Yakima Health District. County-wide septic system records. Reply sent December 17, 2026, answer awaited. [Files](requests/yakima-health-district-septic-systems/)
 - Deschutes County, Oregon. Pauline Word records. Replies sent December 17 and 18, 2026, answer awaited. [Files](requests/deschutes-county-records-correspondence/)
-- Adams County, request 26-514. Sheriff records re-pull, 2020 to 2026, including May 2025 sheriff emails. I paid the $2.82 fee. Answer awaited. [Files](requests/adams-county-26-514-sheriff-records/)
+- Adams County, request 26-514. Sheriff records re-pull, 2020 to 2026. Installment 2 received, 101 files, $4.86 invoice. I paid the $2.82 first fee. [Files](requests/adams-county-26-514-sheriff-records/)
 - Camas School District, request R000330. Athletics facilities and district response on or about November 12, 2026. Clarification sent December 16, 2026, answer awaited. [Files](requests/camas-schools-r000330-athletics-facilities/)
 - Labor and Industries. Pesticide records, request 169520. Clarification sent December 21, 2026, records gathering awaited. [Files](requests/labor-industries-pesticide-records/)
 - Attorney General. Charity care and medical debt records. Filed December 15, 2026, answer awaited. [Files](requests/attorney-general-charity-care-debt/)
@@ -96,13 +96,19 @@ Closed means the agency finished handling the request, whether records came, no 
 
 - Yakima County Sheriff, request Y039044-112226. Body-worn camera policy section 302.11 removed between October 2026 manuals, county answer December 22, 2026, open question remains. [Files](requests/yakima-county-y039044-body-camera/)
 
+- Attorney General, request PRR-2026-1346. Manufactured housing complaints. First installment March 9, 2027. [Files](requests/ag-prr-2026-1346-manufactured-housing/)
+- City of Granger, request 2026-172. Trejo and Marks personnel files. Employee notice sent December 9, 2026, earliest release December 29, 2026. [Files](requests/granger-2026-172-personnel/)
+
 ## Closed
 
 - Yelm, request C000153. Sorensen records. Closed December 17, 2026, no records found. [Files](requests/yelm-c000153-records-search/)
 - Moxee Police Department. Flock camera records. Closed December 15, 2026. [Files](requests/moxee-police-flock-records/)
-- Selah, request 26-763. Flock records follow-up. Opened December 15, 2026, closed December 22, 2026. [Files](requests/selah-26-763-flock-followup/)
+- Selah, request 26-763. Flock records follow-up. Closed December 22, 2026, no responsive records. Follow-up sent on the 469 searches. [Files](requests/selah-26-763-flock-followup/)
 
 
+
+- Yakima County Sheriff, request Y039032. Commissioner and director phone auto-delete settings. Closed December 22, 2026. County texts archived 7 years, purge off, personal-phone county texting banned by policy. Follow-up sent for the missing change log. [Files](requests/yakima-county-y039032-phone-settings/)
+- City of Yakima, request 2111039. Public Records Act procedures and policies. Closed December 22, 2026, 15 files received and read whole. [Files](requests/yakima-2111039-procedures/)
 
 ## Closed on Fees
 
