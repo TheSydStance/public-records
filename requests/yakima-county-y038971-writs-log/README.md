@@ -1,5 +1,3 @@
-# Yakima County Sheriff, request Y038971
+# Yakima County Y038971
 
-Yakima County Sheriff, request Y038971. Civil Division writs and property sales log. Sixteen sale notices received, log missing, follow-up sent, next December 31, 2026.
-
-Start here. This page tells what I asked for and what came back.
+I asked Yakima County for writ and sale records. The installment holds 16 sale notices. Four sale judgments total $1,044,395.98. The writs log and Certificates of Sale confirmation are missing and have been asked for. The next installment is due about December 31, 2026.
