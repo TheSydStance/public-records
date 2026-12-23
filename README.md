@@ -13,7 +13,7 @@ Public records requests tracked in public. Tracker updated December 23, 2026, 91
 - [Documents on Substack](https://thesydstance.substack.com/p/documents)
 - [Corrections](https://thesydstance.substack.com/p/corrections)
 - [Internet Archive index](https://archive.org/details/syd-stance-document-index)
-- [Zenodo newest release](https://zenodo.org/records/25560444)
+- [Zenodo newest release](https://zenodo.org/records/25561099)
 
 ## Newest documents
 
