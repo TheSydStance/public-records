@@ -39,7 +39,7 @@ Closed means the agency finished handling the request, whether records came, no 
 - Yakima County, request Y039325. Pretrial services records. Next installment about December 29, 2026. [Files](requests/yakima-county-y039325-pretrial-services/)
 - Office of Independent Investigations, request P000193. Police use-of-force investigation records. Next installment estimated December 30, 2026. [Files](requests/oii-p000193-use-of-force/)
 - Selah, requests 26-707 and 26-720. Flock camera network audit records. Completion expected December 31, 2026. [Flock audit documents 26-707](requests/selah-26-707-flock-audit/) [Flock audit documents 26-720](requests/selah-26-720-flock-audit/)
-- Selah, request 26-763. Flock records follow-up. Opened December 15, 2026, agency answer awaited. [Files](requests/selah-26-763-flock-followup/)
+- Selah, request 26-763. Flock records follow-up. Opened December 15, 2026, closed December 22, 2026. [Files](requests/selah-26-763-flock-followup/)
 - Intercity Transit, request PRR-2026-265. Community Van and Olympia bus financial records. Next installment on or before December 31, 2026. [Files](requests/intercity-prr-2026-265-transit-finances/)
 - Yakima County, request Y039370. Jail deaths records. Next installment about January 6, 2027. [Files](requests/yakima-county-y039370-jail-deaths/)
 - Yakima County, request Y038988. Settlements of claims against the county, releases, and payment proof.  Next installment about January 8, 2027. [Files](requests/yakima-county-y038988-tort-settlements/)
@@ -86,7 +86,7 @@ Closed means the agency finished handling the request, whether records came, no 
 
 - Public Disclosure Commission, Case 176595. Brian Gaspar signed final order, hearing recording, amended C-4 reports, payment proof, and website expenditure amounts. Sent December 21, 2026, first response due December 29, 2026. [Files](requests/pdc-gaspar-176595/)
 
-- City of Harrington and State Auditor. Audit cost records for Report 1041042. Sent December 21, 2026, answer awaited. [Files](requests/harrington-audit-cost-1041042/)
+- City of Harrington and State Auditor. Audit cost records for Report 1041042. City request 2026-12, update or records on or before January 22, 2027. [Files](requests/harrington-audit-cost-1041042/)
 - Clallam Conservation District. Records request costs and Shogren requests. Sent December 21, 2026, first response December 29, 2026. [Files](requests/clallam-conservation-district-shogren-costs/)
 - Moxee Police Department, request 26.11.07. Jeffrey Burkett personnel, certification, and request log records. First installment received December 22, 2026, second installment due January 15, 2027. [Files](requests/moxee-26-11-07-burkett/)
 - Moxee Police Department. Annual internal automatic license plate reader audit schedule records. Sent December 21, 2026, answer awaited. [Files](requests/moxee-alpr-audit-schedule/)
