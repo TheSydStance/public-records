@@ -1,3 +1,5 @@
-# ecology-p032953-documents-processing
+# Ecology P032953 Documents Processing
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Ecology, request P032953. Official documents and processing notes. Clarification sent December 17, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

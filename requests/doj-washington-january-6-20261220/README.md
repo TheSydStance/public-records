@@ -1,7 +1,5 @@
-# Department of Justice Washington January 6 defendants
+# Doj Washington January 6 20261220
 
-Sent December 20, 2026. Answer awaited.
+United States Department of Justice. Washington January 6 defendants, charges, outcomes, pardons, commutations, and dismissals. Sent December 20, 2026, answer awaited.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.

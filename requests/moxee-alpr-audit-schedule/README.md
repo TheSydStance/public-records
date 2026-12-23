@@ -1,3 +1,5 @@
-# moxee-alpr-audit-schedule
+# Moxee Alpr Audit Schedule
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Moxee Police Department. Annual internal automatic license plate reader audit schedule records. Sent December 21, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.
