@@ -1,0 +1,28 @@
+Dear City of Selah Public Records Officer,
+
+This is a follow-up to request #26-707, filed November 19, 2026. The first installment, released November 24, 2026, produced the ALPR policy manuals and the monthly org-search-audits CSVs. The records below were not in that installment. If any item below is already covered by the remaining installments of #26-707, please say so and I will treat that item as answered by that request.
+
+I request:
+
+1. The Flock Safety contract or agreement under which the City of Selah obtains automated license plate reader services, including any amendments, renewals, and pricing schedules.
+
+2. The camera inventory for the City's ALPR system: the number, location, and installation date of each camera, and which networks or systems each camera feeds.
+
+3. The ALPR audit reports for 2024, 2025, and 2026, including the annual audits required by the ALPR policy, and the retention and deletion log showing what ALPR data was retained and what was deleted, and when.
+
+4. The sharing log for ALPR data: every disclosure of ALPR data to another agency, entity, or person from January 1, 2024 to the present, showing the date, the recipient, and the purpose.
+
+5. The hit and alert file for ALPR searches from January 1, 2024 to the present: the records showing what each search found, including the outcome recorded for the 2024 searches, where the "Received results" field in the produced CSVs is blank.
+
+6. The data dictionary or field definitions for the org-search-audits CSVs, including the definitions of "Total Networks Searched" and "Total Devices Searched," and the user roster and authorization list showing who is authorized to run ALPR searches.
+
+7. The hot list or lists the ALPR system checks searches against, and the records authorizing the May 2025 searches that returned results across 5,734 to 5,791 networks.
+
+8. The change memos, staff reports, and adoption records for the July 2026 ALPR policy manual, including the records showing why the case-number requirement and the 30-day transfer rule from the earlier policy were removed, and any council action or signature adopting the 2026 manual.
+
+Please provide records in electronic format. If any part of this request would incur a fee, please contact me before processing that part; I request a fee waiver under RCW 42.56.120, and any part that would incur a charge is withdrawn rather than processed.
+
+Thank you,
+
+Sydnei Bell
+[email redacted]
