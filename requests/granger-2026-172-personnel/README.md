@@ -1,5 +1,5 @@
-# City of Granger, request 2026-172
+# Granger 2026-172
 
-City of Granger, request 2026-172. Trejo and Marks personnel files. Employee notice sent December 9, 2026, earliest release December 29, 2026.
+I asked the City of Granger for the Trejo and Marks personnel files. The city gave employee notice on December 9, 2026. The earliest release date is December 29, 2026, if no court order stops it.
 
-Start here. This page tells what I asked for and what came back.
+No records have been released yet. This folder will hold the paper when it arrives. Private identifiers stay out of public copies.
