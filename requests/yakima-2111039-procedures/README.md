@@ -1,5 +1,3 @@
-# City of Yakima, request 2111039
+# City of Yakima 2111039
 
-City of Yakima, request 2111039. Public Records Act procedures and policies. Closed December 22, 2026, 15 files received and read whole.
-
-Start here. This page tells what I asked for and what came back.
+I asked the City of Yakima for its public records procedures. The city released 15 files and closed the request on December 22, 2026. The value of this paper is a measuring stick: the city's own written procedures, held beside its practice. No scandal is claimed from this paper.
