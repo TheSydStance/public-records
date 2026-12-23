@@ -1,5 +1,5 @@
-# Criminal Justice Training Commission, request R003647
+# CJTC R003647
 
-Criminal Justice Training Commission, request R003647. Yakima County officers final dispositions, 2021 to 2026. Twenty-seven files received, 93 cases listed, coverage follow-up sent.
+I asked the Washington State Criminal Justice Training Commission for final disposition records. The commission released a spreadsheet covering 93 cases and 26 PDF files. Tabitha wrote that not all final dispositions have a disposition document or notice of separation, so the spreadsheet covers what I asked for.
 
-Start here. This page tells what I asked for and what came back.
+Officer names in this paper are public certification records. Victim names and private identifiers stay out of public copies. A coverage question remains open with the commission.
