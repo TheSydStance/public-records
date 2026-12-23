@@ -104,6 +104,8 @@ Closed means the agency finished handling the request, whether records came, no 
 - Criminal Justice Training Commission, request R003647. Yakima County officers final dispositions, 2021 to 2026. Twenty-seven files received, 93 cases listed, coverage follow-up sent. [Files](requests/cjtc-r003647-final-dispositions/)
 - Pierce County Prosecuting Attorney, request P050579. Keith Swank and Elizabeth Morgan records. Clarification sent, installment March 4, 2027. [Files](requests/pierce-p050579-swank-morgan/)
 
+- Toppenish Police Department, request P004271. Gudino internal affairs records. Twenty-one files received and read whole, audio transcribed, records log asked, next January 28 and February 18, 2027. [Files](requests/toppenish-p004271-gudino/)
+
 ## Closed
 
 - Yelm, request C000153. Sorensen records. Closed December 17, 2026, no records found. [Files](requests/yelm-c000153-records-search/)
