@@ -1,5 +1,5 @@
-# Pierce County Prosecuting Attorney, request P050579
+# Pierce County P050579
 
-Pierce County Prosecuting Attorney, request P050579. Keith Swank and Elizabeth Morgan records. Clarification sent, installment March 4, 2027.
+I asked Pierce County for records concerning Keith Swank and Elizabeth Morgan. The county letter confirms those names for this request. The first installment is due March 4, 2027. A fee estimate comes before any charge.
 
-Start here. This page tells what I asked for and what came back.
+No records have been released yet. This folder will hold the paper when it arrives. Private identifiers stay out of public copies.
