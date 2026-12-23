@@ -1,5 +1,3 @@
-# Yakima County, request Y039024
+# Yakima County Y039024
 
-Yakima County, request Y039024. Ballot reconciliation records. Report received and read whole, tabulation audit logs asked, reply sent.
-
-Start here. This page tells what I asked for and what came back.
+I asked Yakima County for ballot reconciliation records. The paper holds 275 pages. Ballots received total 72,946. Ballots counted total 72,568. Ballots rejected total 378. The discrepancy is zero. The tabulation audit log is missing and has been asked for.
