@@ -39,7 +39,6 @@ Closed means the agency finished handling the request, whether records came, no 
 - Yakima County, request Y039325. Pretrial services records. Next installment about December 29, 2026. [Files](requests/yakima-county-y039325-pretrial-services/)
 - Office of Independent Investigations, request P000193. Police use-of-force investigation records. Next installment estimated December 30, 2026. [Files](requests/oii-p000193-use-of-force/)
 - Selah, requests 26-707 and 26-720. Flock camera network audit records. Completion expected December 31, 2026. [Flock audit documents 26-707](requests/selah-26-707-flock-audit/) [Flock audit documents 26-720](requests/selah-26-720-flock-audit/)
-- Selah, request 26-763. Flock records follow-up. Opened December 15, 2026, closed December 22, 2026. [Files](requests/selah-26-763-flock-followup/)
 - Intercity Transit, request PRR-2026-265. Community Van and Olympia bus financial records. Next installment on or before December 31, 2026. [Files](requests/intercity-prr-2026-265-transit-finances/)
 - Yakima County, request Y039370. Jail deaths records. Next installment about January 6, 2027. [Files](requests/yakima-county-y039370-jail-deaths/)
 - Yakima County, request Y038988. Settlements of claims against the county, releases, and payment proof.  Next installment about January 8, 2027. [Files](requests/yakima-county-y038988-tort-settlements/)
@@ -95,14 +94,16 @@ Closed means the agency finished handling the request, whether records came, no 
 - Ecology, request P033360-122126. Rules for how long records must be kept, and notes made while processing public records requests. Records estimated January 21, 2027. [Files](requests/ecology-p033360-retention-processing-notes/)
 - Department of Social and Health Services, request 202612-PRR-663. Yakima Valley School records. Estimate March 12, 2027. [Files](requests/dshs-prr-663-yakima-valley-school/)
 
+- Yakima County Sheriff, request Y039044-112226. Body-worn camera policy section 302.11 removed between October 2026 manuals, county answer December 22, 2026, open question remains. [Files](requests/yakima-county-y039044-body-camera/)
+
 ## Closed
 
 - Yelm, request C000153. Sorensen records. Closed December 17, 2026, no records found. [Files](requests/yelm-c000153-records-search/)
 - Moxee Police Department. Flock camera records. Closed December 15, 2026. [Files](requests/moxee-police-flock-records/)
+- Selah, request 26-763. Flock records follow-up. Opened December 15, 2026, closed December 22, 2026. [Files](requests/selah-26-763-flock-followup/)
 
 
 
 ## Closed on Fees
 
 - Grandview Police Department. Flock camera records ready for a $10 fee. Closed December 14, 2026. [Files](requests/grandview-police-flock-records/)
-- Yakima County Sheriff, request Y039044-112226. Body-worn camera policy section 302.11 removed between October 2026 manuals, county answer December 22, 2026, open question remains. [Files](requests/yakima-county-y039044-body-camera/)
