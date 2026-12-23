@@ -88,7 +88,7 @@ Closed means the agency finished handling the request, whether records came, no 
 - City of Harrington and State Auditor. Audit cost records for Report 1041042. City request 2026-12, update or records on or before January 22, 2027. [Files](requests/harrington-audit-cost-1041042/)
 - Clallam Conservation District. Records request costs and Shogren requests. Sent December 21, 2026, first response December 29, 2026. [Files](requests/clallam-conservation-district-shogren-costs/)
 - Moxee Police Department, request 26.11.07. Jeffrey Burkett personnel, certification, and request log records. First installment received December 22, 2026, second installment due January 15, 2027. [Files](requests/moxee-26-11-07-burkett/)
-- Moxee Police Department. Annual internal automatic license plate reader audit schedule records. Sent December 21, 2026, answer awaited. [Files](requests/moxee-alpr-audit-schedule/)
+- Moxee Police Department. Annual internal automatic license plate reader audit schedule records. Sent December 21, 2026, Chief Lewis replied, email works best. [Files](requests/moxee-alpr-audit-schedule/)
 - Yakima County Superior Court, request Y039481-122126. Existing eviction case counts for manufactured home parks, January 1, 2021 to today. Filed December 21, 2026, answer awaited. [Files](requests/yakima-county-y039481-eviction-counts/)
 - Ecology, request P033359-122126. Rules for how long notes made while processing public records requests must be kept. Records estimated January 19, 2027. [Files](requests/ecology-p033359-retention/)
 - Ecology, request P033360-122126. Rules for how long records must be kept, and notes made while processing public records requests. Records estimated January 21, 2027. [Files](requests/ecology-p033360-retention-processing-notes/)
@@ -98,6 +98,8 @@ Closed means the agency finished handling the request, whether records came, no 
 
 - Attorney General, request PRR-2026-1346. Manufactured housing complaints. First installment March 9, 2027. [Files](requests/ag-prr-2026-1346-manufactured-housing/)
 - City of Granger, request 2026-172. Trejo and Marks personnel files. Employee notice sent December 9, 2026, earliest release December 29, 2026. [Files](requests/granger-2026-172-personnel/)
+
+- Yakima County Sheriff, request Y038971. Civil Division writs and property sales log. Sixteen sale notices received, log missing, follow-up sent, next December 31, 2026. [Files](requests/yakima-county-y038971-writs-log/)
 
 ## Closed
 
@@ -113,3 +115,4 @@ Closed means the agency finished handling the request, whether records came, no 
 ## Closed on Fees
 
 - Grandview Police Department. Flock camera records ready for a $10 fee. Closed December 14, 2026. [Files](requests/grandview-police-flock-records/)
+- Yakima County, request Y039029. Commissioner sign-off sheets. Closed December 22, 2026, fee declined. [Files](requests/yakima-county-y039029-sign-off/)
