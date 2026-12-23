@@ -1,0 +1,1 @@
+DSHS Residential Care Services letter December 22, 2026. Request 202612-PRR-665 received December 21, 2026. Records estimated on or around March 1, 2027, installments, charges possible with estimate first.
