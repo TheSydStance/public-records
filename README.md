@@ -1,5 +1,7 @@
 # The Syd Stance Public Records
 
+Start here: thesydstance.org. Stories, records tracker, documents, and corrections, all in one place.
+
 I ask the government for records in public. Each request line links to its folder. The folder holds the paper behind that request.
 
 Public records requests tracked in public. Tracker updated December 22, 2026, 82 request lines, 84 documentation folders on GitHub.
