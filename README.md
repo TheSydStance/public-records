@@ -9,7 +9,7 @@ Public records requests tracked in public. Tracker updated December 22, 2026, 82
 ## Start here
 
 - [Public Records Request Tracker](tracker.md)
-- [Google Sites](https://sites.google.com/view/thesydstancepublicrecords/home)
+- [Read the documents](https://thesydstance.org)
 - [Documents on Substack](https://thesydstance.substack.com/p/documents)
 - [Corrections](https://thesydstance.substack.com/p/corrections)
 - [Internet Archive index](https://archive.org/details/syd-stance-document-index)
