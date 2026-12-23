@@ -1,5 +1,4 @@
-# Yakima County, request Y039029
+# Yakima County Y039029
 
-Yakima County, request Y039029. Commissioner sign-off sheets. Closed December 22, 2026, fee declined.
+I asked Yakima County for sign-off records. The request closed clean. A $2.64 fee was declined. No fee was paid.
 
-Start here. This page tells what I asked for and what came back.
