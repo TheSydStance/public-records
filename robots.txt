@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thesydstance.org/sitemap.xml
