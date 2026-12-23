@@ -1,8 +1,10 @@
 # The Syd Stance — Document Index
 
+Start here: thesydstance.org. Stories, records tracker, documents, and corrections, all in one place.
+
 This index lists every document package, newest first. Each entry links to its Archive item. Public records requests tracked in public.
 
-Tracker updated December 22, 2026, 82 request lines, 84 documentation folders on GitHub.
+Tracker updated December 23, 2026, 92 request lines, 94 documentation folders on GitHub.
 
 - [Moxee Police Department, request 26.11.07 (Jeffrey Burkett)](https://github.com/TheSydStance/public-records/tree/main/requests/moxee-26-11-07-burkett), December 22, 2026
 - [Department of Social and Health Services, audit report 1040413](https://github.com/TheSydStance/public-records/tree/main/requests/dshs-1040413), December 22, 2026
@@ -32,4 +34,4 @@ Tracker updated December 22, 2026, 82 request lines, 84 documentation folders on
 - [Moxee Flock Safety, December 2026](https://archive.org/details/syd-stance-moxee-flock-20261202), December 2, 2026
 - [The Syd Stance, November 2026](https://thesydstance.substack.com/archive), November 2026
 
-Updated December 22, 2026. Zenodo newest release: https://zenodo.org/records/25554844 . Start here: https://sites.google.com/view/thesydstancepublicrecords/home
+Updated December 23, 2026. Zenodo newest release: https://zenodo.org/records/25574248 . Start here: thesydstance.org. Stories, records tracker, documents, and corrections, all in one place.
