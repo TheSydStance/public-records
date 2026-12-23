@@ -88,6 +88,7 @@ Closed means the agency finished handling the request, whether records came, no 
 
 - City of Harrington and State Auditor. Audit cost records for Report 1041042. Sent December 21, 2026, answer awaited. [Files](requests/harrington-audit-cost-1041042/)
 - Clallam Conservation District. Records request costs and Shogren requests. Sent December 21, 2026, first response December 29, 2026. [Files](requests/clallam-conservation-district-shogren-costs/)
+- Moxee Police Department, request 26.11.07. Jeffrey Burkett personnel, certification, and request log records. First installment received December 22, 2026, second installment due January 15, 2027. [Files](requests/moxee-26-11-07-burkett/)
 - Moxee Police Department. Annual internal automatic license plate reader audit schedule records. Sent December 21, 2026, answer awaited. [Files](requests/moxee-alpr-audit-schedule/)
 - Yakima County Superior Court, request Y039481-122126. Existing eviction case counts for manufactured home parks, January 1, 2021 to today. Filed December 21, 2026, answer awaited. [Files](requests/yakima-county-y039481-eviction-counts/)
 - Ecology, request P033359-122126. Rules for how long notes made while processing public records requests must be kept. Records estimated January 19, 2027. [Files](requests/ecology-p033359-retention/)
