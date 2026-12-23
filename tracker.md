@@ -6,12 +6,12 @@ Closed means the agency finished handling the request, whether records came, no 
 
 ## In Progress
 
-- City of Granger Police Department. Flock camera searches, network shares, and invalid user records. Lieutenant answer expected December 21, 2026. [Files](requests/granger-police-flock-access/)
-- Union Gap Police Department, request 26-820. Flock license plate reader contracts, policy, Attorney General registration, access and audit records, and annual internal audits. Update promised December 21, 2026. [Files](requests/union-gap-26-820-flock-records/)
+- City of Granger Police Department. Flock camera searches, network shares, and invalid user records. Lieutenant answer awaited. [Files](requests/granger-police-flock-access/)
+- Union Gap Police Department, request 26-820. Flock license plate reader contracts, policy, Attorney General registration, access and audit records, and annual internal audits. Cost estimate promised by December 23, 2026. [Files](requests/union-gap-26-820-flock-records/)
 - City of Yakima, request 2111042. City manager calendars, who met with whom and when. Waiting for a $3.37 invoice. [Files](requests/yakima-2111042-manager-calendars/)
 - Yakima Transit, request 2111391. Dial-A-Ride paratransit records. Filed December 14, 2026, answer awaited. [Files](requests/yakima-transit-2111391-paratransit/)
-- Pierce County, request P050655. February 2025 body-camera ban records. Detailed response due December 21, 2026. [Files](requests/pierce-p050655-body-camera-ban/)
-- Pierce County, request P050656. April 2025 jail death records. Detailed response due December 21, 2026. [Files](requests/pierce-p050656-jail-death-records/)
+- Pierce County, request P050655. February 2025 body-camera ban records. Detailed response awaited. [Files](requests/pierce-p050655-body-camera-ban/)
+- Pierce County, request P050656. April 2025 jail death records. Detailed response awaited. [Files](requests/pierce-p050656-jail-death-records/)
 - Yakima County, request Y039322. Parks septic system records. Answer expected about December 23, 2026. [Files](requests/yakima-county-y039322-parks-septic/)
 - Yakima County, request Y038993. County payroll records. Next installment about December 23, 2026. [Files](requests/yakima-county-y038993-payroll/)
 - Port of Sunnyside, requests 2026-10 and 2026-11. Wastewater and settlement records. Follow-up windows about December 26 and 27, 2026. [Wastewater request documents](requests/port-sunnyside-2026-10-wastewater/) [Settlement request documents](requests/port-sunnyside-2026-11-settlements/)
@@ -68,8 +68,8 @@ Closed means the agency finished handling the request, whether records came, no 
 - Deschutes County, Oregon. Pauline Word records. Replies sent December 17 and 18, 2026, answer awaited. [Files](requests/deschutes-county-records-correspondence/)
 - Adams County, request 26-514. Sheriff records re-pull, 2020 to 2026, including May 2025 sheriff emails. I paid the $2.82 fee. Answer awaited. [Files](requests/adams-county-26-514-sheriff-records/)
 - Camas School District, request R000330. Athletics facilities and district response on or about November 12, 2026. Clarification sent December 16, 2026, answer awaited. [Files](requests/camas-schools-r000330-athletics-facilities/)
-- Labor and Industries. Pesticide records. Filed December 15, 2026, first response due December 22, 2026. [Files](requests/labor-industries-pesticide-records/)
-- Attorney General. Charity care and medical debt records. Filed December 15, 2026, first response due December 22, 2026. [Files](requests/attorney-general-charity-care-debt/)
+- Labor and Industries. Pesticide records, request 169520. Clarification sent December 21, 2026, records gathering awaited. [Files](requests/labor-industries-pesticide-records/)
+- Attorney General. Charity care and medical debt records. Filed December 15, 2026, answer awaited. [Files](requests/attorney-general-charity-care-debt/)
 - Federal Bureau of Investigation, appeal A-2027-00872. Appeal of Flock Safety agreements request 1766235-000, closed after FBI said it could not identify responsive records, asking new search of procurement, contracting, agreement, invoice, payment, and correspondence records. Acknowledged December 14, 2026, answer awaited. [Files](requests/fbi-a-2027-00872-flock-appeal/)
 - United States Department of Justice. Washington January 6 defendants, charges, outcomes, pardons, commutations, and dismissals. Sent December 20, 2026, answer awaited. [Files](requests/doj-washington-january-6-20261220/)
 - Idaho Department of Correction, request PRR-2026-1615. Prison records, denied in full, reply sent December 18, 2026. Answer awaited. [Files](requests/idaho-corrections-prr-2026-1615/)
