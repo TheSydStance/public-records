@@ -17,4 +17,9 @@ Public records requests tracked in public. Tracker updated December 23, 2026, 92
 
 ## Newest documents
 
+- [Toppenish Police, request P004271, December 23, 2026](requests/toppenish-p004271-gudino)
+- [Yakima County, request Y039024, December 23, 2026](requests/yakima-county-y039024-reconciliation)
+- [Moxee Police, request 26.11.07, December 22, 2026](requests/moxee-26-11-07-burkett)
+- [Social and Health Services audit 1040413, December 22, 2026](requests/dshs-1040413)
+- [Yakima County Sheriff Y039044, December 22, 2026](requests/yakima-county-y039044-body-camera)
 - [Brian Gaspar, December 21, 2026](requests/pdc-gaspar-176595)
