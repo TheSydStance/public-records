@@ -2,6 +2,12 @@
 
 I ask the government for records in public. This page shows what I asked for, the confirmation number where the agency gave one, and where each request stands. Updated December 22, 2026. Select Files to see the documents saved for that request.
 
+Solicito información al gobierno de manera pública.
+
+Esta página muestra lo que solicité, el número de confirmación (cuando la agencia lo proporcionó) y el estado actual de cada solicitud.
+
+Selecciona «Archivos» para ver los documentos guardados para esa solicitud. Comienza con la solicitud que envié. Luego lee la respuesta de la agencia o la nota que indica qué documentos de la agencia aún faltan.
+
 Closed means the agency finished handling the request, whether records came, no records existed, or the request was denied. Posted means I published a story about the request. In Progress means the agency has not finished responding. Closed on Fees means a fee stopped the request.
 
 ## In Progress
