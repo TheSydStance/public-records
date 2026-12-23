@@ -6,7 +6,7 @@
       "name": "Bell, Syd"
     }
   ],
-  "description": "<p>Public records requests tracked in public. Tracker updated December 22, 2026, 80 request lines, 82 documentation folders on GitHub.</p>\n<p>Archive of The Syd Stance public-records repository: tracker, request packages through <a href=\"https://github.com/TheSydStance/public-records/tree/main/requests/pdc-gaspar-176595\">Brian Gaspar, December 21, 2026</a> (newest first), requests-folders zip, corrections and index. Start here: <a href=\"https://sites.google.com/view/thesydstancepublicrecords/home\">Google Sites</a>.</p>\n<p>New in this version: Brian Gaspar, December 21, 2026, newest first; updated tracker wording and Google Sites link.</p>\n<p>Read the live tracker at <a href=\"https://github.com/TheSydStance/public-records/blob/main/tracker.md\">tracker.md</a> and the <a href=\"https://github.com/TheSydStance/public-records/blob/main/README.md\">README</a>. Corrections: <a href=\"https://thesydstance.substack.com/p/corrections\">thesydstance.substack.com/p/corrections</a>.</p>",
+  "description": "<p>Public records requests tracked in public. Tracker updated December 22, 2026, 82 request lines, 84 documentation folders on GitHub.</p>\n<p>Archive of The Syd Stance public-records repository: tracker, request packages through <a href=\"https://github.com/TheSydStance/public-records/tree/main/requests/pdc-gaspar-176595\">Brian Gaspar, December 21, 2026</a> (newest first), requests-folders zip, corrections and index. Start here: <a href=\"https://sites.google.com/view/thesydstancepublicrecords/home\">Google Sites</a>.</p>\n<p>New in this version: Brian Gaspar, December 21, 2026, newest first; updated tracker wording and Google Sites link.</p>\n<p>Read the live tracker at <a href=\"https://github.com/TheSydStance/public-records/blob/main/tracker.md\">tracker.md</a> and the <a href=\"https://github.com/TheSydStance/public-records/blob/main/README.md\">README</a>. Corrections: <a href=\"https://thesydstance.substack.com/p/corrections\">thesydstance.substack.com/p/corrections</a>.</p>",
   "keywords": [
     "public records",
     "Washington",
@@ -17,7 +17,7 @@
   "publication_date": "2026-12-22",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/TheSydStance/public-records/tree/v2026.12.22.1",
+      "identifier": "https://github.com/TheSydStance/public-records/tree/v2026.12.22.4",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
@@ -39,5 +39,5 @@
   ],
   "title": "The Syd Stance Public Records \u2013 December 22, 2026",
   "upload_type": "dataset",
-  "version": "v2026.12.22.3"
+  "version": "v2026.12.22.4"
 }
