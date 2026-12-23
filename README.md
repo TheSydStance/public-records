@@ -2,7 +2,7 @@
 
 I ask the government for records in public. Each request line links to its folder. The folder holds the paper behind that request.
 
-Public records requests tracked in public. Tracker updated December 22, 2026, 80 request lines, 82 documentation folders on GitHub.
+Public records requests tracked in public. Tracker updated December 22, 2026, 81 request lines, 83 documentation folders on GitHub.
 
 ## Start here
 
