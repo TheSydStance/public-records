@@ -1,3 +1,5 @@
-# union-gap-26-820-flock-records
+# Union Gap 26 820 Flock Records
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Union Gap Police Department, request 26-820. Flock license plate reader contracts, policy, Attorney General registration, access and audit records, and annual internal audits. Cost estimate promised by December 23, 2026.
+
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.

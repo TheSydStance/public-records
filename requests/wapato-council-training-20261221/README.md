@@ -1,7 +1,5 @@
-# City of Wapato council training, public comment, credit card policy
+# Wapato Council Training 20261221
 
-Sent December 21, 2026. First response due December 29, 2026.
+City of Wapato. Council and mayor training, public comment policy and minutes, and credit card policy records. Sent December 21, 2026, first response due December 29, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

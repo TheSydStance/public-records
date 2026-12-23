@@ -1,3 +1,5 @@
-# granger-police-flock-access
+# Granger Police Flock Access
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+City of Granger Police Department. Flock camera searches, network shares, and invalid user records. Lieutenant answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

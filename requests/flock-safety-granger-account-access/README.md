@@ -1,3 +1,5 @@
-# flock-safety-granger-account-access
+# Flock Safety Granger Account Access
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Flock Safety. Granger invalid user, network shares, and contract limits. Sent December 18, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

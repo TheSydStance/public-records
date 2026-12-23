@@ -1,3 +1,5 @@
-# yakima-transit-2111391-paratransit
+# Yakima Transit 2111391 Paratransit
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Yakima Transit, request 2111391. Dial-A-Ride paratransit records. Filed December 14, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

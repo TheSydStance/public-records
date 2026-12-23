@@ -1,7 +1,5 @@
-# Washington State Bar Association Shogren 202312-6
+# Wsba Shogren 202312 6
 
-Sent December 20, 2026. Response expected about January 19, 2027.
+Washington State Bar Association. Shogren disciplinary hearing transcript, exhibit list, admitted and refused exhibits, and Board adoption order. Sent December 20, 2026, response expected about January 19, 2027.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

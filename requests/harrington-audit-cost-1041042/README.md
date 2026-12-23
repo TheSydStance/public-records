@@ -1,3 +1,5 @@
-# harrington-audit-cost-1041042
+# Harrington Audit Cost 1041042
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+City of Harrington and State Auditor. Audit cost records for Report 1041042. Sent December 21, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.

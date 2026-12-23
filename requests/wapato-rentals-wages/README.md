@@ -1,7 +1,5 @@
-# City of Wapato community center rentals and city hall wages
+# Wapato Rentals Wages
 
-Sent December 19, 2026. Answer expected about December 28, 2026.
+City of Wapato. Community center rentals and city hall vacation and wages. Sent December 19, 2026, answer expected about December 28, 2026.
 
-- [Requesting email](request.txt)
-
-Agency replies and records received will be added here, redacted only to protect minors, victims, medical details, and private identifiers.
+Start with request.txt. That is the exact request I sent. Then read paper-gap.txt. That names the agency paper still missing.

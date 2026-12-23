@@ -1,3 +1,5 @@
-# health-n021520-charity-care
+# Health N021520 Charity Care
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Health, request N021520. Charity care records. By June 16, 2027.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

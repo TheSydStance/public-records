@@ -1,3 +1,5 @@
-# yakima-county-y039439-prosecutor-referral
+# Yakima County Y039439 Prosecutor Referral
 
-Documentation for this request is in this folder. Files means the paper behind the request.
+Yakima County, request Y039439. Wapato mayor prosecutor referral paper. Filed December 19, 2026, answer awaited.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.
