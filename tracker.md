@@ -106,6 +106,8 @@ Closed means the agency finished handling the request, whether records came, no 
 
 - Toppenish Police Department, request P004271. Gudino internal affairs records. Twenty-one files received and read whole, audio transcribed, records log asked, next January 28 and February 18, 2027. [Files](requests/toppenish-p004271-gudino/)
 
+- Yakima County, request Y039024. Ballot reconciliation records. Report received and read whole, tabulation audit logs asked, reply sent. [Files](requests/yakima-county-y039024-reconciliation/)
+
 ## Closed
 
 - Yelm, request C000153. Sorensen records. Closed December 17, 2026, no records found. [Files](requests/yelm-c000153-records-search/)
