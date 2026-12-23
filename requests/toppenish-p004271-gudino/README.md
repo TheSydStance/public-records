@@ -1,5 +1,5 @@
-# Toppenish Police Department, request P004271
+# Toppenish P004271
 
-Toppenish Police Department, request P004271. Gudino internal affairs records. Twenty-one files received and read whole, audio transcribed, records log asked, next January 28 and February 18, 2027.
+I asked the City of Toppenish for the internal affairs file on Officer Rosendo Gudino. The first installment holds 21 files, including 4 audio files transcribed at 5,510 words. The department sustained violations, reprimanded the officer, and notified the prosecutor. The investigation did not prove intentional falsification.
 
-Start here. This page tells what I asked for and what came back.
+The exemption log is missing and has been asked for. The next installment is due January 28, 2027. The final installment is due February 18, 2027. Victim and private material stays out of public copies.
