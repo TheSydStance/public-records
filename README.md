@@ -4,7 +4,7 @@ Start here: thesydstance.org. Stories, records tracker, documents, and correctio
 
 I ask the government for records in public. Each request line links to its folder. The folder holds the paper behind that request.
 
-Public records requests tracked in public. Tracker updated December 23, 2026, 93 request lines, 95 documentation folders on GitHub.
+Public records requests tracked in public. Tracker updated December 24, 2026, 93 request lines, 95 documentation folders on GitHub.
 
 ## Start here
 
@@ -13,7 +13,7 @@ Public records requests tracked in public. Tracker updated December 23, 2026, 93
 - [Documents on Substack](https://thesydstance.substack.com/p/documents)
 - [Corrections](https://thesydstance.substack.com/p/corrections)
 - [Internet Archive index](https://archive.org/details/syd-stance-document-index)
-- [Zenodo newest release](https://zenodo.org/records/25584627)
+- [Zenodo newest release](https://zenodo.org/records/25609798)
 
 ## Newest documents
 
