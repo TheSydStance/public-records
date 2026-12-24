@@ -13,7 +13,7 @@ Closed means the agency finished handling the request, whether records came, no 
 ## In Progress
 
 - City of Granger Police Department. Flock camera searches, network shares, and invalid user records. Lieutenant answer awaited. [Files](requests/granger-police-flock-access/)
-- Union Gap Police Department, request 26-820. Flock license plate reader records. Breakdown received, spreadsheets, contract, and policy picked, filing total $2.80, permits held without a waiver, audits January 4, 2027, reply sent. [Files](requests/union-gap-26-820-flock-records/)
+- Union Gap Police Department, request 26-820. Flock license plate reader records. Breakdown received, spreadsheets, contract, and policy picked, $2.80 paid December 24, 2026, first installment released, remainder or update on or before December 28, 2026, audits after January 4, 2027, reply sent. [Files](requests/union-gap-26-820-flock-records/)
 - City of Yakima, request 2111042. City manager calendars, who met with whom and when. Update January 12, 2027, records in clerks review. [Files](requests/yakima-2111042-manager-calendars/)
 - Yakima Transit, request 2111391. Dial-A-Ride paratransit records. Filed December 14, 2026, answer awaited. [Files](requests/yakima-transit-2111391-paratransit/)
 - Pierce County, request P050655. February 2025 body-camera ban records. First installment March 30, 2027. [Files](requests/pierce-p050655-body-camera-ban/)
@@ -22,7 +22,7 @@ Closed means the agency finished handling the request, whether records came, no 
 - Yakima County, request Y038993. County payroll records. Next installment about December 24, 2026. [Files](requests/yakima-county-y038993-payroll/)
 - Port of Sunnyside, requests 2026-10 and 2026-11. Wastewater and settlement records. Follow-up windows about December 26 and 27, 2026. [Wastewater request documents](requests/port-sunnyside-2026-10-wastewater/) [Settlement request documents](requests/port-sunnyside-2026-11-settlements/)
 - Department of Social and Health Services. Records showing how the agency responded to problems identified by the State Auditor on State Auditor Report 1040413. Request 202612-PRR-665 received December 21, 2026, records estimated on or around March 1, 2027. [Files](requests/dshs-1040413/)
-- Department of Children, Youth, and Families. Records showing how the agency responded to problems identified by the State Auditor on State Auditor Report 1040247. Sent December 19, 2026, receipt confirmed, answer expected about December 28, 2026. [Files](requests/dcyf-1040247/)
+- Department of Children, Youth, and Families, request 202612-PRR-1036. Records showing how the agency responded to problems identified by the State Auditor on State Auditor Report 1040247. Acknowledged December 24, 2026, records estimated February 4, 2027, no paper yet. [Files](requests/dcyf-1040247/)
 - City of Wapato. Insurance coverage and claim file for State Auditor Fraud Report 1041026. Sent December 19, 2026, answer expected about December 28, 2026. [Files](requests/wapato-insurance-1041026/)
 - City of Wapato. Community center rentals and city hall vacation and wages. Sent December 19, 2026, answer expected about December 28, 2026. [Files](requests/wapato-rentals-wages/)
 - City of Wapato. Cemetery endowment and improvement fund records, Ordinance 710, fund balances, transfers, employee costs, and committee records. Sent December 20, 2026, answer expected about December 28, 2026. [Files](requests/wapato-cemetery-ordinance-710/)
