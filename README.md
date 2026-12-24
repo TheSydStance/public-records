@@ -23,3 +23,5 @@ Public records requests tracked in public. Tracker updated December 23, 2026, 93
 - [Social and Health Services audit 1040413, December 22, 2026](requests/dshs-1040413)
 - [Yakima County Sheriff Y039044, December 22, 2026](requests/yakima-county-y039044-body-camera)
 - [Brian Gaspar, December 21, 2026](requests/pdc-gaspar-176595)
+
+[Subscribe in English](https://the-syd-stance.kit.com/66a0b2d912) · [Suscríbete en español](https://the-syd-stance.kit.com/d00a1af34e)
