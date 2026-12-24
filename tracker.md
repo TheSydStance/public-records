@@ -1,6 +1,6 @@
 # Public Records Request Tracker
 
-I ask the government for records in public. This page shows what I asked for, the confirmation number where the agency gave one, and where each request stands. Updated December 23, 2026. Select Files to see the documents saved for that request.
+I ask the government for records in public. This page shows what I asked for, the confirmation number where the agency gave one, and where each request stands. Updated December 24, 2026. Select Files to see the documents saved for that request.
 
 Solicito información al gobierno de manera pública.
 
@@ -13,13 +13,13 @@ Closed means the agency finished handling the request, whether records came, no 
 ## In Progress
 
 - City of Granger Police Department. Flock camera searches, network shares, and invalid user records. Lieutenant answer awaited. [Files](requests/granger-police-flock-access/)
-- Union Gap Police Department, request 26-820. Flock license plate reader contracts, policy, Attorney General registration, access and audit records, and annual internal audits. Cost estimate $180.10. I narrowed the request in my reply. [Files](requests/union-gap-26-820-flock-records/)
+- Union Gap Police Department, request 26-820. Flock license plate reader records. Breakdown received, spreadsheets, contract, and policy picked, filing total $2.80, permits held without a waiver, audits January 4, 2027, reply sent. [Files](requests/union-gap-26-820-flock-records/)
 - City of Yakima, request 2111042. City manager calendars, who met with whom and when. Update January 12, 2027, records in clerks review. [Files](requests/yakima-2111042-manager-calendars/)
 - Yakima Transit, request 2111391. Dial-A-Ride paratransit records. Filed December 14, 2026, answer awaited. [Files](requests/yakima-transit-2111391-paratransit/)
 - Pierce County, request P050655. February 2025 body-camera ban records. First installment March 30, 2027. [Files](requests/pierce-p050655-body-camera-ban/)
 - Pierce County, request P050656. April 2025 jail death records. First installment March 30, 2027. [Files](requests/pierce-p050656-jail-death-records/)
-- Yakima County, request Y039322. Parks septic system records. Answer expected about December 23, 2026. [Files](requests/yakima-county-y039322-parks-septic/)
-- Yakima County, request Y038993. County payroll records. Next installment about December 23, 2026. [Files](requests/yakima-county-y038993-payroll/)
+- Yakima County, request Y039322. Parks septic system records. Answer expected about December 24, 2026. [Files](requests/yakima-county-y039322-parks-septic/)
+- Yakima County, request Y038993. County payroll records. Next installment about December 24, 2026. [Files](requests/yakima-county-y038993-payroll/)
 - Port of Sunnyside, requests 2026-10 and 2026-11. Wastewater and settlement records. Follow-up windows about December 26 and 27, 2026. [Wastewater request documents](requests/port-sunnyside-2026-10-wastewater/) [Settlement request documents](requests/port-sunnyside-2026-11-settlements/)
 - Department of Social and Health Services. Records showing how the agency responded to problems identified by the State Auditor on State Auditor Report 1040413. Request 202612-PRR-665 received December 21, 2026, records estimated on or around March 1, 2027. [Files](requests/dshs-1040413/)
 - Department of Children, Youth, and Families. Records showing how the agency responded to problems identified by the State Auditor on State Auditor Report 1040247. Sent December 19, 2026, receipt confirmed, answer expected about December 28, 2026. [Files](requests/dcyf-1040247/)
@@ -46,7 +46,7 @@ Closed means the agency finished handling the request, whether records came, no 
 - Ecology, request P033197. Sewer and wastewater systems serving mobile home parks in Yakima, permits, spills, inspections, violations, and enforcement, January 2021 onward. Estimated on or before January 13, 2027. [Files](requests/ecology-p033197-mobile-home-wastewater/)
 - Ecology, request P033229. Nitrate contamination records. Estimated January 14, 2027. [Files](requests/ecology-p033229-nitrate-contamination/)
 - Yakima Housing Authority. Housing totals from January 2023 onward, without individual tenants' identifying information. Paper expected about January 15, 2027. [Files](requests/yakima-housing-aggregate-records/)
-- Sunnyside, request C000246. Perry and Chiprez internal affairs files and July 17, 2026 fatal shooting case 2026-0000584 records. Closed December 23, 2026, 53 files received and read whole, reply sent, shooting file withheld by Yakima Valley Special Investigations Unit. [Files](requests/sunnyside-c000246-police-investigations/)
+- Sunnyside, request C000246. Perry and Chiprez internal affairs files and July 17, 2026 fatal shooting case 2026-0000584 records. Closed December 24, 2026, 53 files received and read whole, reply sent, shooting file withheld by Yakima Valley Special Investigations Unit. [Files](requests/sunnyside-c000246-police-investigations/)
 - Criminal Justice Training Commission, request R003645. Keith Swank certification records. Clarification sent December 18, 2026, answer awaited. [Files](requests/cjtc-r003645-officer-certification/)
 - Criminal Justice Training Commission, request R003646. Harold Ashworth certification records. Clarification sent December 18, 2026, answer awaited. [Files](requests/cjtc-r003646-officer-certification/)
 - Office of Independent Investigations, request P000195. Agency budget records. Further response on or before January 19, 2027. [Files](requests/oii-p000195-agency-budget/)
