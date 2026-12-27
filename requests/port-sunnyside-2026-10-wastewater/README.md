@@ -1,3 +1,5 @@
 # Port Sunnyside 2026 10 Wastewater
 
-Start here. This page tells what I asked for and what came back.
+Port of Sunnyside, request 2026-10. Wastewater records.
+
+Start with request.txt. That is the exact request I sent. Then read agency-paper.md. That is the agency answer saved for this request.

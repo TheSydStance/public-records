@@ -1,0 +1,88 @@
+# Email
+
+## Message
+
+From: City of Selah WA Public Records <[email redacted]>  
+To: [email redacted]  
+Reply to: [email redacted]  
+Subject: [Document Released to Requester] City of Selah, WA public records request #26-707  
+Sent: Tue, 24 Nov 2026 19:38:49 +0000  
+Sent (UTC): 2026-11-24T19:38:49.000Z  
+Sent (America/Los_Angeles): 2026-11-24T11:38:49.000-08:00  
+Body coverage: full  
+Body format: markdown  
+
+## Attachments
+
+No attachments.
+
+## Body
+
+[Document Released to Requester] City of Selah, WA public records request #26-707
+
+| -- Attach a non-image file and/or reply ABOVE THIS LINE with a message, and it will be sent to staff on this request. -- |
+
+ City of Selah, WA Public Records
+
+ Documents have been released for record request #26-707 along with the following message:
+
+Dear Sydnei,
+The Selah Police Department is in receipt of your 11/19/26 public records request for the following: *Public Records Request — Selah Police Department Flock Safety / ALPR records*
+
+*Under the Washington Public Records Act, RCW 42.56, I request copies of the following records concerning the Selah Police Department's automated license plate reader (ALPR) system operated with Flock Safety:*
+
+*1. Any contract or agreement between the City and Flock Safety, if the City holds one; and any agreement, memorandum of understanding, or correspondence between the City and Yakima County concerning Flock cameras installed in Selah, including right-of-way permits or pole-attachment approvals for those cameras.*
+*2. The Department's ALPR policy, and any prior versions in effect since January 1, 2024.*
+*3. The Department's ALPR system registration filing with the Washington Attorney General under RCW 10.130.*
+*4. The Department's ALPR access records maintained under section 6 of SB 6002 (2026) and its audit trail records maintained under RCW 10.130.080, for January 1, 2024 to the present, in native electronic format where available. I am requesting the access and audit records, not ALPR data itself, which I understand is exempt under RCW 10.130.050.*
+*5. The Department's annual internal ALPR audits under RCW 10.130.080.*
+
+*If any record is withheld in whole or in part, please identify the specific exemption relied on for each record, as RCW 42.56.210(3) requires, and produce every reasonably segregable portion of each record.*
+
+*Please produce the records electronically. If fees will exceed $25, please give me an itemized estimate before incurring them. I understand the City will respond within five business days under RCW 42.56.520.*
+
+*Thank you for your time.*
+
+*Sydnei Bell*
+*[address redacted]
+*Naches, WA 98937*
+*[email redacted]*
+
+This request has been assigned public records request (PRR) #26-707. Please refer to this number in any future correspondence with this request. This email also serves as the City’s official five-day response to your request.
+
+We are in the process of searching for responsive records and are providing a first installment today to fulfill parts #2 and #4 of your request. We will provide documents on a rolling basis as they become available and expect to complete your request by Thursday, December 31, 2026.
+
+Please let me know if you have any questions.
+
+Thank you,
+
+Laura Conger
+Police Records
+
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2025\-10.csv](https://selahwa.nextrequest.com/documents/74455456?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2025\-11.csv](https://selahwa.nextrequest.com/documents/74455457?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-01.csv](https://selahwa.nextrequest.com/documents/74455458?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2025\-12.csv](https://selahwa.nextrequest.com/documents/74455459?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-03.csv](https://selahwa.nextrequest.com/documents/74455460?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-02.csv](https://selahwa.nextrequest.com/documents/74455461?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-04.csv](https://selahwa.nextrequest.com/documents/74455462?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-05.csv](https://selahwa.nextrequest.com/documents/74455463?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-06.csv](https://selahwa.nextrequest.com/documents/74455464?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-07.csv](https://selahwa.nextrequest.com/documents/74455465?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-09.csv](https://selahwa.nextrequest.com/documents/74455466?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-08.csv](https://selahwa.nextrequest.com/documents/74455467?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-10.csv](https://selahwa.nextrequest.com/documents/74455468?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-01.csv](https://selahwa.nextrequest.com/documents/74455469?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2026\-11.csv](https://selahwa.nextrequest.com/documents/74455470?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-03.csv](https://selahwa.nextrequest.com/documents/74455471?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-02.csv](https://selahwa.nextrequest.com/documents/74455472?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-06.csv](https://selahwa.nextrequest.com/documents/74455473?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-04.csv](https://selahwa.nextrequest.com/documents/74455474?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-05.csv](https://selahwa.nextrequest.com/documents/74455475?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-08.csv](https://selahwa.nextrequest.com/documents/74455476?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-07.csv](https://selahwa.nextrequest.com/documents/74455477?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-10.csv](https://selahwa.nextrequest.com/documents/74455478?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-09.csv](https://selahwa.nextrequest.com/documents/74455479?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-11.csv](https://selahwa.nextrequest.com/documents/74455480?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2025\-01.csv](https://selahwa.nextrequest.com/documents/74455481?token=[redacted])
+- [org\-search\-audits\_4a2f8506\-dc0d\-4cbd\-ac45\-c0ee0e6eca5b\_2024\-12.csv](https://selahwa.nextrequest.com/documents/74455482?token=[redacted]
